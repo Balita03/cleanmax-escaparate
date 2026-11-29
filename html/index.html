@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<!-- Autor: DAVID BALADÓN SÁNCHEZ -->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanMAX - Limpieza profesional</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <div class="pagina" id="inicio">
+        <!-- Cabecera y menú -->
+        <header class="cabecera">
+            <div class="marco logo">Logo</div>
+            <strong class="marca">CleanMAX</strong>
+            <div class="buscador">
+                <input type="search" placeholder="Buscar productos..." aria-label="Buscar productos">
+                <button type="button" disabled>Buscar</button>
+            </div>
+            <button type="button" disabled>Iniciar sesión</button>
+        </header>
+
+        <nav class="menu" aria-label="Menú principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#hosteleria">Hostelería</a>
+            <a href="#industria">Industria</a>
+            <a href="#ofertas">Ofertas</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#sequia">Sequía</a>
+            <a href="#multimedia">Multimedia</a>
+        </nav>
+
+        <main class="contenido">
+            <!-- Imagen principal representada con un marco -->
+            <section class="presentacion ancho-completo">
+                <div class="marco-principal visual-principal">
+                    <img src="../banner/banner_limpieza.webp" alt="CleanMAX: limpieza profesional para tu negocio, calidad, frescura, eficacia y confianza" width="1600" height="800" fetchpriority="high">
+                    <h1>Soluciones profesionales de limpieza</h1>
+                    <a class="boton" href="#productos">Ver productos</a>
+                </div>
+            </section>
+
+            <section class="bloque dos-columnas" id="empresa">
+                <h2>Información de la empresa</h2>
+                <p><strong>Quiénes somos:</strong> Una empresa de limpieza profesional.</p>
+                <p><strong>Qué hacemos:</strong> Suministramos productos y ofrecemos asesoramiento.</p>
+                <p><strong>Nuestros sectores:</strong> <span id="hosteleria">Hostelería</span>,
+                    <span id="industria">industria</span> y oficinas.</p>
+            </section>
+
+            <section class="bloque" id="destacados">
+                <h2>Productos destacados</h2>
+                <ul>
+                    <li>Desengrasante</li>
+                    <li>Limpiacristales</li>
+                    <li>Celulosa</li>
+                </ul>
+                <a class="boton" href="#productos">Ver catálogo</a>
+            </section>
+
+            <!-- Tres productos, sin fotografías -->
+            <article class="bloque producto" id="productos">
+                <div class="marco marco-producto">Fotografía del producto</div>
+                <h2>Desengrasante</h2>
+                <p class="precio">12,50 €</p>
+                <details class="detalle">
+                    <summary>Ver producto</summary>
+                    <p>Producto para eliminar la grasa de cocinas y superficies.</p>
+                </details>
+            </article>
+
+            <article class="bloque producto">
+                <div class="marco marco-producto">Fotografía del producto</div>
+                <h2>Detergente</h2>
+                <p class="precio">8,95 €</p>
+                <details class="detalle">
+                    <summary>Ver producto</summary>
+                    <p>Detergente para la limpieza diaria de superficies.</p>
+                </details>
+            </article>
+
+            <article class="bloque producto">
+                <div class="marco marco-producto">Fotografía del producto</div>
+                <h2>Celulosa</h2>
+                <p class="precio">15,40 €</p>
+                <details class="detalle">
+                    <summary>Ver producto</summary>
+                    <p>Papel de limpieza para el uso diario en el trabajo.</p>
+                </details>
+            </article>
+
+            <!-- Redes sociales, ubicación y promociones -->
+            <section class="bloque">
+                <h2>Síguenos en Instagram</h2>
+                <div class="fotos-redes">
+                    <div class="marco marco-redes">Foto</div>
+                    <div class="marco marco-redes">Foto</div>
+                    <div class="marco marco-redes">Foto</div>
+                </div>
+                <p>@CleanMAX</p>
+            </section>
+
+            <section class="bloque">
+                <h2>Encuéntranos</h2>
+                <p>Ubicación</p>
+                <div class="marco marco-mapa">Mapa</div>
+                <p><button type="button" disabled>Utilizar mi ubicación</button></p>
+            </section>
+
+            <section class="bloque" id="ofertas">
+                <h2>Novedades</h2>
+                <h3>20% de descuento</h3>
+                <p>En una selección de productos de limpieza.</p>
+                <a class="boton" href="#productos">Ver oferta</a>
+            </section>
+
+            <!-- Contacto e información adicional -->
+            <section class="bloque" id="contacto">
+                <h2>Contacta con nosotros</h2>
+                <form class="formulario">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="Tu correo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje"></textarea>
+                    <button type="button" disabled>Enviar</button>
+                </form>
+            </section>
+
+            <section class="bloque dos-columnas">
+                <h2>Información adicional</h2>
+                <p>Atención personalizada.</p>
+                <p><strong>Dirección:</strong> Avenida24  Madrid</p>
+                <p><strong>Teléfono:</strong> 111111111</p>
+                <p><strong>Correo:</strong> hola@cleanmax.com</p>
+                <p><strong>Horario:</strong> Lunes a viernes, de 08:00 a 18:00.</p>
+            </section>
+
+            <!-- UNIDAD 3: Multimedia. Galería en tres columnas en escritorio y una en móvil. -->
+            <section class="bloque ancho-completo" id="sequia">
+                <h2>Sequía: imágenes y concienciación</h2>
+                <p>Imágenes ilustrativas editadas para esta práctica. El mensaje «Drought in Spain» es una marca de agua de la actividad; las fotografías no certifican ubicaciones españolas.</p>
+                <div class="galeria-multimedia">
+                    <figure class="tarjeta-multimedia"><picture><source srcset="../img/Desierto.webp" type="image/webp"><img src="../img/Desierto.jpg" alt="Paisaje árido: imagen editada sin figura humana y con marca de agua" loading="lazy" width="1200" height="800"></picture><figcaption>Desierto: eliminación de persona y retoque de color.</figcaption></figure>
+                    <figure class="tarjeta-multimedia"><picture><source srcset="../img/sequia1.webp" type="image/webp"><img src="../img/sequia1.jpg" alt="Puente sobre terreno seco, con retoque cromático" loading="lazy" width="960" height="721"></picture><figcaption>Sequía 1: brillo, contraste y color.</figcaption></figure>
+                    <figure class="tarjeta-multimedia"><picture><source srcset="../img/sequia2.webp" type="image/webp"><img src="../img/sequia2.jpg" alt="Puente sobre cauce seco con recorte y viñeteado" loading="lazy" width="960" height="640"></picture><figcaption>Sequía 2: recorte y viñeteado.</figcaption></figure>
+                </div>
+            </section>
+
+            <section class="bloque ancho-completo" id="multimedia">
+                <h2>Recursos multimedia</h2>
+                <div class="multimedia-dos-columnas">
+                    <article class="recurso-panel" id="audio-multimedia">
+                        <h3>Audio ambiental</h3>
+                        <p>Fragmento editado de 45 segundos con entrada y salida progresivas y normalización de volumen.</p>
+                        <audio controls preload="none" aria-label="Audio ambiental de CleanMAX">
+                            <source src="../audio/CreativeCommonsSong.mp3" type="audio/mpeg">
+                            <source src="../audio/CreativeCommonsSong.ogg" type="audio/ogg">
+                            <source src="../audio/CreativeCommonsSong.aac" type="audio/aac">
+                            Tu navegador no puede reproducir audio HTML5.
+                        </audio>
+                        <p><a href="../audio/CreativeCommonsSong.mp3" download>Descargar el audio MP3</a></p>
+                        <p class="nota-licencia">Música: «Lost Ballet» — AM Sound / Bensound.</p>
+                    </article>
+                    <article class="recurso-panel" id="video-multimedia">
+                        <h3>Temperatura y precipitaciones en el siglo XXI</h3>
+                        <p>Fragmento de 10 segundos del material climático de NASA, con encuadre ampliado, corrección de color y fundidos de entrada y salida.</p>
+                        <video controls preload="metadata" playsinline poster="../img/poster-video.jpg" width="640" height="360" aria-label="Vídeo de NASA sobre escenarios climáticos">
+                            <source src="../video/TemperaturaYPrecipitacionSigloXXI.mp4" type="video/mp4">
+                            <source src="../video/TemperaturaYPrecipitacionSigloXXI.webm" type="video/webm">
+                            <source src="../video/TemperaturaYPrecipitacionSigloXXI.ogv" type="video/ogg">
+                            Tu navegador no puede reproducir vídeo HTML5.
+                        </video>
+                        <p><a href="../video/TemperaturaYPrecipitacionSigloXXI.mp4" download>Descargar vídeo MP4</a> · <a href="https://commons.wikimedia.org/wiki/File:21st_Century_Temperature_and_Precipitation_Scenarios.ogv" target="_blank" rel="noopener noreferrer">Ver fuente original en Wikimedia Commons</a></p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="bloque ancho-completo" id="animacion">
+                <h2>Banner animado: cada gota cuenta</h2>
+                <iframe src="../banner/banner.html" class="iframe-banner" title="Campaña animada de concienciación sobre la sequía" loading="lazy"></iframe>
+                <p class="alternativa-banner"><a href="../banner/banner.html">Abrir el banner animado en una página independiente</a></p>
+            </section>
+
+            <section class="bloque ancho-completo" id="infantil">
+                <h2>Promoción para centros educativos</h2>
+                <div class="promo-infantil">
+                    <img src="../banner/banner_educacion.webp" alt="Banner vertical de productos profesionales para hostelería, industria y oficinas" loading="lazy" width="750" height="1500">
+                    <div><h3>Espacios cuidados, centros más confortables</h3><p>Ofrecemos suministros de limpieza profesional adaptados a espacios educativos y colectivos.</p><p>Imagen promocional original aportada para la práctica.</p><a class="boton" href="#contacto">Contacta con nosotros</a></div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="pie">
+            <p>© CleanMAX · David Baladón Sánchez</p>
+            <nav class="enlaces-pie" aria-label="Información del pie de página">
+                <span>Registro</span>
+                <a href="#empresa">Empresa</a>
+                <a href="#contacto">Contacto</a>     
+                <span>Privacidad</span>
+                <span>Condiciones de uso</span>
+                <span>Derechos de uso</span>
+            </nav>
+        </footer>
+    </div>
+</body>
+</html>

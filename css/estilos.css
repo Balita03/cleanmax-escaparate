@@ -1,0 +1,118 @@
+/* Autor: DAVID BALADÓN SÁNCHEZ */
+
+/* Prototipo */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    padding: 16px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #222;
+    background: white;
+}
+.pagina { max-width: 1100px; margin: auto; }
+.cabecera, .menu, .bloque, .presentacion, .pie {
+    padding: 14px;
+    border: 1px solid #aaa;
+}
+.cabecera, .menu, .contenido { margin-bottom: 16px; }
+.cabecera { display: flex; align-items: center; gap: 16px; }
+.marca { font-size: 18px; }
+.buscador { display: flex; flex: 1; gap: 8px; min-width: 0; }
+.buscador input { flex: 1; min-width: 0; }
+.menu { display: flex; justify-content: space-between; gap: 12px; }
+a { color: #0000ee; }
+.contenido { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.dos-columnas { grid-column: span 2; }
+.ancho-completo { grid-column: 1 / -1; }
+.bloque { min-width: 0; }
+
+/* Marcos vacíos */
+.marco {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    border: 1px solid #aaa;
+    background: #eee;
+    color: #555;
+    text-align: center;
+}
+.logo { width: 75px; height: 42px; flex-shrink: 0; }
+.marco-principal { min-height: 230px; padding: 16px; flex-direction: column; }
+.marco-principal h1 { margin: 12px 0; color: #222; font-size: 23px; }
+.marco-producto { height: 150px; }
+.fotos-redes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.marco-redes { height: 88px; }
+.marco-mapa { height: 110px; margin-bottom: 12px; }
+
+/* Titulos y enlaces */
+.bloque > h2 {
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #aaa;
+    font-size: 16px;
+    font-weight: normal;
+}
+h3 { font-size: 16px; }
+.producto h2 { margin: 12px 0 4px; padding-bottom: 0; border-bottom: 0; }
+.precio { margin: 4px 0 12px; }
+input, textarea, button { font: inherit; }
+input, textarea { padding: 8px; border: 1px solid #aaa; }
+button, .boton, summary {
+    padding: 8px 12px;
+    border: 1px solid #888;
+    background: white;
+    color: #0000ee;
+    cursor: pointer;
+    text-align: center;
+}
+.boton { display: inline-block; text-decoration: none; }
+.producto summary, .bloque > .boton, .bloque > button {
+    display: block;
+    width: 100%;
+}
+button:disabled { color: #555; opacity: 1; cursor: default; }
+.detalle p { margin-bottom: 0; }
+.formulario label { display: block; margin-bottom: 4px; }
+.formulario input, .formulario textarea {
+    display: block;
+    width: 100%;
+    margin-bottom: 12px;
+}
+.formulario textarea { min-height: 90px; resize: vertical; }
+.formulario button { width: 100%; }
+
+/* Pie de pág */
+.pie { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 12px; }
+.enlaces-pie { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (max-width: 700px) {
+    .cabecera, .menu { flex-wrap: wrap; }
+    .buscador { flex-basis: 100%; }
+    .contenido { grid-template-columns: 1fr; }
+    .dos-columnas, .ancho-completo { grid-column: span 1; }
+}
+
+/* UNIDAD 3 - multimedia añadido sobre los estilos originales */
+.visual-principal { display:flex; flex-direction:column; gap:14px; align-items:center; }
+.visual-principal img {display:block;width:100%;height:auto;max-height:420px;object-fit:cover;border:1px solid #ddd}
+.visual-principal h1 {font-size:25px;text-align:center;margin:4px 0;color:#184956}
+.visual-principal .boton{padding:10px 25px;background:#d7f4ef;border-radius:5px;color:#14434e}
+.menu { flex-wrap:wrap; }
+.galeria-multimedia{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:15px}
+.tarjeta-multimedia{margin:0;min-width:0;border:1px solid #b2d2d7;padding:9px;background:#f1f8f9}
+.tarjeta-multimedia img{width:100%;height:180px;object-fit:cover;display:block}
+.tarjeta-multimedia figcaption{margin-top:8px;font-size:13px}
+.multimedia-dos-columnas{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.recurso-panel{min-width:0;background:#eef8f7;padding:16px;border-radius:6px;border:1px solid #c3dcdb}
+.recurso-panel h3{margin:0 0 8px}
+.recurso-panel audio,.recurso-panel video{display:block;width:100%;max-width:100%;height:auto}
+.recurso-panel video{background:#092b32;aspect-ratio:16/9}
+.nota-licencia{font-size:12px;color:#72521e}
+.iframe-banner{border:0;display:block;width:100%;height:230px;background:#d1eeee}
+.alternativa-banner{font-size:12px}
+.promo-infantil{display:grid;grid-template-columns:minmax(160px,250px) 1fr;gap:24px;align-items:center}
+.promo-infantil img{display:block;width:100%;height:auto;max-height:380px;object-fit:contain}
+.promo-infantil .boton{margin-top:10px}
+@media(max-width:700px){.galeria-multimedia,.multimedia-dos-columnas,.promo-infantil{grid-template-columns:1fr}.tarjeta-multimedia img{height:auto}.iframe-banner{height:290px}.visual-principal img{max-height:none}}
